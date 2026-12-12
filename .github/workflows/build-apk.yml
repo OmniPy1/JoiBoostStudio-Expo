@@ -43,7 +43,7 @@ jobs:
         working-directory: ${{ steps.loc.outputs.dir }}
         run: |
           npm install --no-audit --no-fund
-          npx expo install expo-asset
+          npx expo install expo-asset expo-font
           npx expo install --fix
 
       - name: Generate native Android project
